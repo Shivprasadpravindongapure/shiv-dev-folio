@@ -57,28 +57,39 @@ export default function ContactSection() {
       setErrors(errs);
       return;
     }
+
+    const accessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY;
+    if (!accessKey) {
+      setStatus('error');
+      return;
+    }
+
     setStatus('loading');
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 10000);
 
     try {
-      const response = await fetch(`https://formsubmit.co/ajax/${personalInfo.email}`, {
+      const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
           Accept: 'application/json',
         },
+        signal: controller.signal,
         body: JSON.stringify({
+          access_key: accessKey,
           name: form.name.trim(),
           email: form.email.trim(),
-          subject: form.subject.trim() || 'Portfolio Enquiry',
+          subject: form.subject.trim() || `Portfolio Enquiry from ${form.name.trim()}`,
           message: form.message.trim(),
-          _subject: `Portfolio Enquiry from ${form.name.trim()}`,
-          _replyto: form.email.trim(),
-          _template: 'table',
+          from_name: 'Shivprasad Portfolio',
+          replyto: form.email.trim(),
         }),
       });
 
-      if (!response.ok) {
-        throw new Error('Failed to send message');
+      const data = await response.json();
+      if (!response.ok || !data.success) {
+        throw new Error(data.message || 'Failed to send message');
       }
 
       setStatus('success');
@@ -86,6 +97,8 @@ export default function ContactSection() {
       setTimeout(() => setStatus('idle'), 6000);
     } catch {
       setStatus('error');
+    } finally {
+      clearTimeout(timeoutId);
     }
   };
 
