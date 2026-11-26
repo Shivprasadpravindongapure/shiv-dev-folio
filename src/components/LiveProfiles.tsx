@@ -49,8 +49,8 @@ export default function LiveProfiles() {
           if (cfJson.status === 'OK') {
             const unique = new Set(
               cfJson.result
-                .filter((s: any) => s.verdict === 'OK')
-                .map((s: any) => s.problem.name)
+                .filter((s: { verdict: string; problem: { name: string } }) => s.verdict === 'OK')
+                .map((s: { verdict: string; problem: { name: string } }) => s.problem.name)
             );
             setCodeforcesData({ solvedProblems: unique.size });
           }

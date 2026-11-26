@@ -42,7 +42,7 @@ export default function CommandPalette({ isOpen, onClose }: CommandPaletteProps)
     {
       id: 'linkedin',
       label: 'Open LinkedIn',
-      description: 'linkedin.com/in/shivprasadpravindongapure',
+      description: 'linkedin.com/in/shivprasad-dongapure-35760a290',
       icon: '💼',
       category: 'Social',
       action: () => { window.open(personalInfo.socials.linkedin, '_blank'); onClose(); },
