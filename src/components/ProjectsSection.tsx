@@ -2,7 +2,9 @@ import React, { useState, useEffect } from 'react';
 import { ExternalLink, Github, X, Check, ArrowUpRight } from 'lucide-react';
 import { projects } from '../data/portfolio';
 
-type Project = typeof projects[0];
+type Project = typeof projects[0] & {
+  deployments?: { label: string; url: string }[];
+};
 
 function ProjectModal({ project, onClose }: { project: Project; onClose: () => void }) {
   useEffect(() => {
@@ -150,17 +152,51 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
             </div>
           </div>
 
+          {project.deployments && project.deployments.length > 0 && (
+            <div style={{ marginBottom: '1.5rem' }}>
+              <h4
+                style={{
+                  fontSize: '0.75rem',
+                  fontWeight: 600,
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.06em',
+                  color: 'var(--text-muted)',
+                  marginBottom: '0.625rem',
+                }}
+              >
+                Live Deployments
+              </h4>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                {project.deployments.map((dep) => (
+                  <a
+                    key={dep.url}
+                    href={dep.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="badge badge-accent"
+                    style={{ textDecoration: 'none', padding: '0.35rem 0.7rem' }}
+                  >
+                    <ExternalLink size={12} />
+                    {dep.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+
           <div style={{ display: 'flex', gap: '0.75rem', flexWrap: 'wrap' }}>
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-outline"
-              style={{ flex: 1 }}
-            >
-              <Github size={16} />
-              View Source
-            </a>
+            {project.github && (
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline"
+                style={{ flex: 1 }}
+              >
+                <Github size={16} />
+                View Source
+              </a>
+            )}
             {project.live && (
               <a
                 href={project.live}
@@ -312,23 +348,25 @@ export default function ProjectsSection() {
                   marginTop: 'auto',
                 }}
               >
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '0.35rem',
-                    fontSize: '0.8125rem',
-                    fontWeight: 600,
-                    color: 'var(--text-secondary)',
-                    textDecoration: 'none',
-                  }}
-                >
-                  <Github size={14} />
-                  Code
-                </a>
+                {project.github && (
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '0.35rem',
+                      fontSize: '0.8125rem',
+                      fontWeight: 600,
+                      color: 'var(--text-secondary)',
+                      textDecoration: 'none',
+                    }}
+                  >
+                    <Github size={14} />
+                    Code
+                  </a>
+                )}
 
                 {project.live && (
                   <a
@@ -338,13 +376,22 @@ export default function ProjectsSection() {
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
-                      gap: '0.3rem',
+                      gap: '0.35rem',
                       fontSize: '0.8125rem',
                       fontWeight: 600,
                       color: 'var(--accent)',
                       textDecoration: 'none',
                     }}
                   >
+                    <span
+                      style={{
+                        width: '6px',
+                        height: '6px',
+                        borderRadius: '50%',
+                        background: 'var(--success)',
+                        display: 'inline-block',
+                      }}
+                    />
                     <ExternalLink size={14} />
                     Live Demo
                   </a>

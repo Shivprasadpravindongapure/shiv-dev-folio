@@ -73,6 +73,7 @@ export const skills = [
     category: "Databases",
     emoji: "🗃️",
     items: [
+      { name: "PostgreSQL (pgvector)", icon: "🐘", level: 86 },
       { name: "MongoDB (Mongoose)", icon: "🍃", level: 88 },
       { name: "MySQL (Schema Design)", icon: "🐬", level: 85 },
     ],
@@ -81,7 +82,8 @@ export const skills = [
     category: "AI & Tools",
     emoji: "🤖",
     items: [
-      { name: "LLM APIs (OpenAI, Gemini)", icon: "🧠", level: 85 },
+      { name: "RAG & Vector Search", icon: "🔍", level: 88 },
+      { name: "LLM APIs (OpenAI, Gemini, Groq)", icon: "🧠", level: 88 },
       { name: "LangChain", icon: "🔗", level: 75 },
       { name: "Prompt Design", icon: "✍️", level: 85 },
       { name: "Git & GitHub", icon: "🐙", level: 92 },
@@ -151,6 +153,45 @@ export const experience = [
 // ============================================================
 
 export const projects = [
+  {
+    id: 0,
+    title: "DocuMind AI — Document Intelligence & Agent Platform",
+    description:
+      "Multi-tenant RAG platform with dual workspaces: private Document Research & Audit (25 formats, hybrid HNSW + tsvector RRF search) and AI Agent Studio with embeddable widgets, REST API, and WhatsApp webhook.",
+    longDescription:
+      "Architected a multi-tenant, RAG-powered Document Intelligence & AI Agent platform with two independent user workspaces plus an Admin Monitor sharing a unified extraction, vector-indexing, and LLM orchestration engine. Document Workspace supports batch uploads (20 files, 100 MB/file, 25 formats including PDF with OCR fallback), hybrid semantic + full-text search (pgvector HNSW + GIN tsvector + Reciprocal Rank Fusion), Research Agent Mode, and Audit / Fact-Check Mode with page-level citations (100% Citation Correctness, 0.818 Recall@5/8, 0.758 MRR). AI Agent Workspace enables custom-branded assistants with isolated knowledge bases, Q&A/Profile/Document training, live Playground, and deployment via Public URL, iframe embed, floating widget.js, SHA-256 authenticated REST API, or WhatsApp webhook.",
+    tech: [
+      "React 19",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "Python",
+      "FastAPI",
+      "PostgreSQL (pgvector)",
+      "Groq LLM",
+      "FastEmbed",
+      "Docker",
+      "Tailwind CSS",
+      "Supabase / S3",
+    ],
+    github: "https://github.com/Shivprasadpravindongapure/document-ai",
+    live: "https://doc-ai-shiv.vercel.app",
+    featured: true,
+    category: "AI & ML",
+    image: "📄",
+    color: "from-indigo-500/20 to-blue-500/20",
+    highlights: [
+      "Dual Workspaces + Admin Monitor",
+      "Hybrid pgvector HNSW + tsvector RRF",
+      "25 Formats & Page-Level Citations",
+      "Multi-Channel Agent Deployment",
+    ],
+    deployments: [
+      { label: "Frontend (Vercel)", url: "https://doc-ai-shiv.vercel.app" },
+      { label: "Backend API (Render)", url: "https://documind-backend-otn5.onrender.com" },
+      { label: "AI Service (HF Spaces)", url: "https://prasaddddon-documind-ai-service.hf.space" },
+    ],
+  },
   {
     id: 1,
     title: "AI Traffic Management System",

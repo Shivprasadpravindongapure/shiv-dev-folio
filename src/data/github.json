@@ -1,100 +1,78 @@
 {
   "profile": {
-    "public_repos": 24,
-    "followers": 4,
-    "following": 5,
+    "public_repos": 26,
+    "followers": 3,
+    "following": 6,
     "bio": null,
     "location": null,
     "avatar_url": "https://avatars.githubusercontent.com/u/187841817?v=4"
   },
   "topRepos": [
     {
-      "id": 1132286459,
-      "name": "shiv-dev-folio",
+      "id": 1478235004,
+      "name": "document-ai",
       "description": null,
       "language": "TypeScript",
       "stargazers_count": 0,
       "forks_count": 0,
       "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/shiv-dev-folio",
-      "updated_at": "2026-06-16T17:19:00Z"
+      "html_url": "https://github.com/Shivprasadpravindongapure/document-ai",
+      "updated_at": "2026-12-01T17:04:58Z"
     },
     {
-      "id": 1266457434,
-      "name": "docodeago-survey-builder",
+      "id": 1447299827,
+      "name": "hb-",
+      "description": null,
+      "language": "TypeScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "html_url": "https://github.com/Shivprasadpravindongapure/hb-",
+      "updated_at": "2026-11-06T03:56:42Z"
+    },
+    {
+      "id": 1441665257,
+      "name": "Ai-agent",
+      "description": "task ",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "html_url": "https://github.com/Shivprasadpravindongapure/Ai-agent",
+      "updated_at": "2026-11-01T09:45:49Z"
+    },
+    {
+      "id": 1415358828,
+      "name": "docflow-agent",
+      "description": null,
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "html_url": "https://github.com/Shivprasadpravindongapure/docflow-agent",
+      "updated_at": "2026-10-22T10:40:20Z"
+    },
+    {
+      "id": 1132286459,
+      "name": "shiv-dev-folio",
       "description": null,
       "language": "TypeScript",
       "stargazers_count": 1,
       "forks_count": 0,
       "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/docodeago-survey-builder",
-      "updated_at": "2026-06-16T10:28:20Z"
+      "html_url": "https://github.com/Shivprasadpravindongapure/shiv-dev-folio",
+      "updated_at": "2026-10-14T17:51:07Z"
     },
     {
-      "id": 1270000283,
-      "name": "github-analyzer-api",
+      "id": 1355517067,
+      "name": "prototype",
       "description": null,
-      "language": "JavaScript",
+      "language": "HTML",
       "stargazers_count": 0,
       "forks_count": 0,
       "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/github-analyzer-api",
-      "updated_at": "2026-06-15T11:12:10Z"
-    },
-    {
-      "id": 1258962905,
-      "name": "AI-App-Compiler",
-      "description": null,
-      "language": "Python",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/AI-App-Compiler",
-      "updated_at": "2026-06-04T07:03:21Z"
-    },
-    {
-      "id": 1252241093,
-      "name": "Ai-Intern-Match",
-      "description": null,
-      "language": "TypeScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/Ai-Intern-Match",
-      "updated_at": "2026-06-01T19:19:48Z"
-    },
-    {
-      "id": 1212810310,
-      "name": "smart-civic-reporting",
-      "description": null,
-      "language": null,
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/smart-civic-reporting",
-      "updated_at": "2026-04-16T18:54:25Z"
-    },
-    {
-      "id": 1205265244,
-      "name": "workshop",
-      "description": "screening test",
-      "language": "Python",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/workshop",
-      "updated_at": "2026-04-09T04:02:02Z"
-    },
-    {
-      "id": 1202201319,
-      "name": "AI-Based-Intelligent-Traffic-Managment-System",
-      "description": "“An AI-based intelligent traffic management system that uses real-time CCTV data to detect vehicle density and dynamically control traffic signals, ensuring efficient flow and emergency vehicle priority.”",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/AI-Based-Intelligent-Traffic-Managment-System",
-      "updated_at": "2026-04-05T18:46:29Z"
+      "html_url": "https://github.com/Shivprasadpravindongapure/prototype",
+      "updated_at": "2026-09-03T04:43:20Z"
     },
     {
       "id": 943476319,
@@ -108,54 +86,86 @@
         "github-config"
       ],
       "html_url": "https://github.com/Shivprasadpravindongapure/Shivprasadpravindongapure",
-      "updated_at": "2026-03-31T04:57:35Z"
+      "updated_at": "2026-07-26T02:04:58Z"
     },
     {
-      "id": 1187453163,
-      "name": "LinkLoom",
-      "description": "Real-time chat and video calling app using MERN, Stream API, and WebRTC.",
+      "id": 1202201319,
+      "name": "AI-Based-Intelligent-Traffic-Managment-System",
+      "description": "“An AI-based intelligent traffic management system that uses real-time CCTV data to detect vehicle density and dynamically control traffic signals, ensuring efficient flow and emergency vehicle priority.”",
       "language": "JavaScript",
+      "stargazers_count": 2,
+      "forks_count": 1,
+      "topics": [],
+      "html_url": "https://github.com/Shivprasadpravindongapure/AI-Based-Intelligent-Traffic-Managment-System",
+      "updated_at": "2026-07-22T22:46:03Z"
+    },
+    {
+      "id": 1302626571,
+      "name": "LTS-Customer-app",
+      "description": null,
+      "language": "TypeScript",
       "stargazers_count": 0,
       "forks_count": 0,
       "topics": [],
-      "html_url": "https://github.com/Shivprasadpravindongapure/LinkLoom",
-      "updated_at": "2026-03-24T09:56:53Z"
+      "html_url": "https://github.com/Shivprasadpravindongapure/LTS-Customer-app",
+      "updated_at": "2026-07-17T13:16:50Z"
+    },
+    {
+      "id": 1295223247,
+      "name": "modelsuite-qualification",
+      "description": "Official qualification repository for ModelSuite applicants.  Used to evaluate technical skills, code quality, and workflow standards before onboarding.",
+      "language": null,
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "topics": [],
+      "html_url": "https://github.com/Shivprasadpravindongapure/modelsuite-qualification",
+      "updated_at": "2026-07-09T12:36:13Z"
     }
   ],
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 797971,
-      "percentage": "33.09"
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 699972,
-      "percentage": "29.03"
+      "bytes": 879720,
+      "percentage": "53.04"
     },
     {
       "name": "Python",
-      "bytes": 681598,
-      "percentage": "28.27"
+      "bytes": 397633,
+      "percentage": "23.98"
     },
     {
-      "name": "HTML",
-      "bytes": 131343,
-      "percentage": "5.45"
+      "name": "JavaScript",
+      "bytes": 304749,
+      "percentage": "18.37"
     },
     {
       "name": "CSS",
-      "bytes": 100214,
-      "percentage": "4.16"
+      "bytes": 41177,
+      "percentage": "2.48"
     },
     {
-      "name": "Shell",
-      "bytes": 306,
-      "percentage": "0.01"
+      "name": "HTML",
+      "bytes": 32032,
+      "percentage": "1.93"
+    },
+    {
+      "name": "PLpgSQL",
+      "bytes": 2165,
+      "percentage": "0.13"
+    },
+    {
+      "name": "TeX",
+      "bytes": 608,
+      "percentage": "0.04"
+    },
+    {
+      "name": "Dockerfile",
+      "bytes": 390,
+      "percentage": "0.02"
     },
     {
       "name": "Procfile",
-      "bytes": 50,
+      "bytes": 25,
       "percentage": "0.00"
     }
   ]
