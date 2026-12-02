@@ -9,6 +9,7 @@ import AchievementsSection from './components/AchievementsSection';
 import EducationSection from './components/EducationSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
+import ChatbotWidget from './components/ChatbotWidget';
 
 const GitHubSection = lazy(() => import('./components/GitHubSection'));
 
@@ -38,6 +39,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <ChatbotWidget />
     </div>
   );
 }
